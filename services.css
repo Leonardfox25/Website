@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background: wheat;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background: rgb(47, 44, 44);
+    padding: 12px;
+    text-align: center;
+}
+
+.navbar ul {
+    list-style: none;
+}
+
+.navbar ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: orange;
+}
+
+.services {
+    width: 80%;
+    margin: 50px auto;
+}
+
+.services h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.service-item {
+    background: #f8f8f8;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 6px solid orange;
+    border-radius: 8px;
+}
+
+.service-item h2 {
+    margin: 0 0 10px;
+}
